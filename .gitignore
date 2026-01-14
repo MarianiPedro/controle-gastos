@@ -1,0 +1,17 @@
+# Node
+node_modules/
+build/
+dist/
+
+# .NET
+bin/
+obj/
+
+# SQLite
+*.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
